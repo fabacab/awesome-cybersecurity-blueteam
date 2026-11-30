@@ -337,6 +337,7 @@ See also [awesome-pentest § Social Engineering Tools](https://github.com/fabaca
 
 - [Crossfeed](https://docs.crossfeed.cyber.dhs.gov/) - Continuously enumerates and monitors an organization’s public-facing attack surface in order to discover assets and flag potential security flaws.
 - [Starbase](https://github.com/JupiterOne/starbase) - Collects assets and relationships from services and systems into an intuitive graph view to offer graph-based security analysis for everyone.
+- [Open Domain Check](https://www.opendomaincheck.com/): Free external attack surface analysis of a domain — subdomains (CT logs, passive DNS), email authentication, web configuration and exposed services, with evidence for each finding.
 
 ### Endpoint Detection and Response (EDR)
 
