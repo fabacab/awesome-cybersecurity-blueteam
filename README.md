@@ -166,6 +166,7 @@ See also [awesome-devsecops](https://github.com/devsecops/awesome-devsecops).
 - [helm-secrets](https://github.com/jkroepke/helm-secrets) - Helm plugin that helps manage secrets with Git workflow and stores them anywhere, backed by SOPS.
 - [terrascan](https://runterrascan.io/) - Static code analyzer for Infrastructure as Code tools that helps detect compliance and security violations to mitigate risk before provisioning cloud native resources.
 - [tfsec](https://aquasecurity.github.io/tfsec/) - Static analysis security scanner for your Terraform code designed to run locally and in CI pipelines.
+- [OLEG x402 Audit Tools](https://x402.fored.id/) - Remote x402 v2.18 Base USDC MCP server (`io.github.foredstudio/oleg-x402-tools`) with 89 pay-per-call defensive audit APIs and 173 MCP tools (DNS/TLS, HTTP headers, SBOM/OSV CVE, Docker/K8s, IAM, OpenAPI, supply-chain).
 
 ### Application or Binary Hardening
 
