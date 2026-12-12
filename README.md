@@ -235,6 +235,7 @@ See also [awesome-honeypots](https://github.com/paralax/awesome-honeypots).
 - [Shufflecake](https://shufflecake.net/) - Plausible deniability for multiple hidden filesystems on Linux.
 - [USB Keystroke Injection Protection](https://github.com/google/ukip) - Daemon for blocking USB keystroke injection devices on Linux systems.
 - [chkrootkit](http://chkrootkit.org/) - Locally checks for signs of a rootkit on GNU/Linux systems.
+- [Vision](https://github.com/dilezo/vision) - Zero-dependency, 100% local-first security posture and exposure scanner for Linux, Windows, and macOS (Python 3 stdlib) covering Zero-Trust firewall/egress, OS/boot hardening, PQC crypto, persistence, 24h critical events, offline Sigma rules, and local AI/MCP configs with a static HTML dashboard.
 
 ### Sandboxes
 
