@@ -438,6 +438,7 @@ See also [awesome-tor](https://github.com/ajvb/awesome-tor).
 - [Certbot](https://certbot.eff.org/) - Free tool to automate the issuance and renewal of TLS certificates from the [LetsEncrypt Root CA](https://letsencrypt.org/) with plugins that configure various Web and e-mail server software.
 - [MITMEngine](https://github.com/cloudflare/mitmengine) - Golang library for server-side detection of TLS interception events.
 - [Tor](https://torproject.org/) - Censorship circumvention and anonymizing overlay network providing distributed, cryptographically verified name services (`.onion` domains) to enhance publisher privacy and service availability.
+- [XYUtil Transport, DNSSEC and Email Security Audit Suite](https://www.xyutil.com/security-tools/en/) - Free live TLS 1.3 handshake, HSTS/CSP header, EDNS0/TCP DNSSEC, and SPF/DKIM/DMARC/MTA-STS defensive posture testing suite.
 
 ### Overlay and Virtual Private Networks (VPNs)
 
