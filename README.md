@@ -210,7 +210,7 @@ See also [§ Dependency confusion](#dependency-confusion).
 - [Grafeas](https://grafeas.io/) - Open artifact metadata API to audit and govern your software supply chain.
 - [Helm GPG (GnuPG) Plugin](https://github.com/technosophos/helm-gpg) - Chart signing and verification with GnuPG for Helm.
 - [Notary](https://github.com/theupdateframework/notary) - Aims to make the internet more secure by making it easy for people to publish and verify content.
-- [QuorumProof Verify](https://github.com/Quorum-Proof/quorumproof-verify) - Offline SHA-256 and Ed25519 release evidence bundle verifier CLI with zero runtime dependencies.
+- [QuorumProof Verify](https://github.com/Quorum-Proof/quorumproof-verify) - Offline Python CLI for SHA-256 hash-chain (stdlib-only) and Ed25519 (optional `cryptography` extra) release evidence bundle verification.
 - [in-toto](https://in-toto.io/) - Framework to secure the integrity of software supply chains.
 
 ## Honeypots
