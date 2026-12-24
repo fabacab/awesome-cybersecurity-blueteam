@@ -228,13 +228,15 @@ See also [awesome-honeypots](https://github.com/paralax/awesome-honeypots).
 ## Host-based tools
 
 - [Artillery](https://github.com/BinaryDefense/artillery) - Combination honeypot, filesystem monitor, and alerting system designed to protect Linux and Windows operating systems.
+- [chkrootkit](http://chkrootkit.org/) - Locally checks for signs of a rootkit on GNU/Linux systems.
 - [Crowd Inspect](https://www.crowdstrike.com/resources/community-tools/crowdinspect-tool/) - Free tool for Windows systems aimed to alert you to the presence of malware that may be communicating over the network.
 - [Fail2ban](https://www.fail2ban.org/) - Intrusion prevention software framework that protects computer servers from brute-force attacks.
+- [Macaroni Rockets EDR](https://macaronirockets.com/) - Free (proprietary) Windows EDR for small teams and under resourced organizations. EV-signed agent, Microsoft attestation-signed kernel driver, runs alongside Defender. Integrates with a free Elastic back end SIEM.
 - [Open Source HIDS SECurity (OSSEC)](https://www.ossec.net/) - Fully open source and free, feature-rich, Host-based Instrusion Detection System (HIDS).
 - [Rootkit Hunter (rkhunter)](http://rkhunter.sourceforge.net/) - POSIX-compliant Bash script that scans a host for various signs of malware.
 - [Shufflecake](https://shufflecake.net/) - Plausible deniability for multiple hidden filesystems on Linux.
 - [USB Keystroke Injection Protection](https://github.com/google/ukip) - Daemon for blocking USB keystroke injection devices on Linux systems.
-- [chkrootkit](http://chkrootkit.org/) - Locally checks for signs of a rootkit on GNU/Linux systems.
+
 
 ### Sandboxes
 
@@ -250,9 +252,11 @@ See also [awesome-honeypots](https://github.com/paralax/awesome-honeypots).
 
 See also [awesome-incident-response](https://github.com/meirwah/awesome-incident-response).
 
-- [LogonTracer](https://github.com/JPCERTCC/LogonTracer) - Investigate malicious Windows logon by visualizing and analyzing Windows event log.
-- [Volatility](https://www.volatilityfoundation.org/) - Advanced memory forensics framework.
 - [aws_ir](https://github.com/ThreatResponse/aws_ir) - Automates your incident response with zero security preparedness assumptions.
+- [LogonTracer](https://github.com/JPCERTCC/LogonTracer) - Investigate malicious Windows logon by visualizing and analyzing Windows event log.
+- [Macaroni Rockets Active Memory Forensics](https://macaronirockets.com/) - Free (proprietary) Windows Memory Forensics for small teams and under resourced organizations.
+- [Volatility](https://www.volatilityfoundation.org/) - Advanced memory forensics framework.
+
 
 ### IR management consoles
 
@@ -332,14 +336,17 @@ See also [awesome-pentest § Social Engineering Tools](https://github.com/fabaca
 (Also known as *secure-by-default baselines* and *implemented best practices*.)
 
 - [Bunkerized-nginx](https://github.com/bunkerity/bunkerized-nginx) - Docker image of an NginX configuration and scripts implementing many defensive techniques for Web sites.
+- [Macaroni Rockets Hard Potato](https://macaronirockets.com/) - Windows/Linux hardening + compliance scanning toolkit (HardenedGPO, ComplianceScan, Linux scripts).
 
 ## Security monitoring
 
 - [Crossfeed](https://docs.crossfeed.cyber.dhs.gov/) - Continuously enumerates and monitors an organization’s public-facing attack surface in order to discover assets and flag potential security flaws.
+- [Macaroni Rockets Active Memory Forensics](https://macaronirockets.com/) - Free (proprietary) Windows Memory Forensics for small teams and under resourced organizations.
 - [Starbase](https://github.com/JupiterOne/starbase) - Collects assets and relationships from services and systems into an intuitive graph view to offer graph-based security analysis for everyone.
 
 ### Endpoint Detection and Response (EDR)
 
+- [Macaroni Rockets EDR](https://macaronirockets.com/) - Free (proprietary) Windows EDR for small teams and under resourced organizations. EV-signed agent, Microsoft attestation-signed kernel driver, runs alongside Defender. Integrates with a free Elastic back end SIEM.
 - [Wazuh](https://wazuh.com/) - Open source, multiplatform agent-based security monitoring based on a fork of OSSEC HIDS.
 
 ### Network Security Monitoring (NSM)
