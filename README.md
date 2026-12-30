@@ -336,6 +336,7 @@ See also [awesome-pentest § Social Engineering Tools](https://github.com/fabaca
 ## Security monitoring
 
 - [Crossfeed](https://docs.crossfeed.cyber.dhs.gov/) - Continuously enumerates and monitors an organization’s public-facing attack surface in order to discover assets and flag potential security flaws.
+- [FrogHacker Defense](https://github.com/wwyhji/froghacker-defense) - AI defense (blue team) toolkit: unified detection engine with 63 detect_* rules across 8 domains (AD attack, AI security aligned to OWASP LLM Top 10 / ASI, ICS, mobile, wireless, Windows, blue team, web), plus honeypot, IDS rule generation, firewall baseline, hardening audit, file integrity monitoring, honeytokens and SOAR playbooks.
 - [Starbase](https://github.com/JupiterOne/starbase) - Collects assets and relationships from services and systems into an intuitive graph view to offer graph-based security analysis for everyone.
 
 ### Endpoint Detection and Response (EDR)
